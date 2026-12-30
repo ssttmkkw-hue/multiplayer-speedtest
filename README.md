@@ -33,7 +33,7 @@ node bench.mjs https://example.onrender.com
 ```js
 window.SPEEDTEST_SERVERS = [
   { name: "Railway", url: "https://your-app.up.railway.app" },
-  { name: "Render", url: "保留现有 Render 地址" }
+  { name: "Render", url: "https://multiplayer-speedtest.onrender.com" }
 ];
 ```
 
